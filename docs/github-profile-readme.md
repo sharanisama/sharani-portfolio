@@ -29,7 +29,7 @@ I build reliable web applications with a focus on clean interfaces, maintainable
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/sharani-reddy-6b5b3438a)
-- [Portfolio source](https://github.com/sharanisama/sharani-portfolio)
+- [Portfolio](https://sharanisama.github.io/sharani-portfolio/)
 - Email: [sharanireddysama@gmail.com](mailto:sharanireddysama@gmail.com)
 
 > Portfolio and project links are added only when their public repositories or deployments are verified.

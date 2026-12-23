@@ -8,6 +8,7 @@ const links = ["About", "Experience", "Projects", "Skills", "Contact"];
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
   return (
     <header className="site-header">
       <div className="container nav-wrap">
@@ -20,7 +21,7 @@ export function Header() {
         <nav id="primary-nav" className={open ? "nav-links open" : "nav-links"} aria-label="Primary navigation">
           <Link href="/" onClick={() => setOpen(false)}>Home</Link>
           {links.map((item) => <Link key={item} href={`/#${item.toLowerCase()}`} onClick={() => setOpen(false)}>{item}</Link>)}
-          <a className="button button-small" href="/resume/Sama-Sharani-Reddy-Resume.pdf" target="_blank" rel="noreferrer">Resume <Download size={17} /></a>
+          <a className="button button-small" href={`${basePath}/resume/Sama-Sharani-Reddy-Resume.pdf`} target="_blank" rel="noreferrer">Resume <Download size={17} /></a>
         </nav>
       </div>
     </header>

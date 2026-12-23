@@ -5,7 +5,7 @@ import { profile } from "@/content/site";
 import "./globals.css";
 
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
-const siteUrl = "https://sharanireddy.dev";
+const siteUrl = "https://sharanisama.github.io/sharani-portfolio";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: { type: "profile", url: siteUrl, title: "Sama Sharani Reddy | Software Developer", description: profile.summary, siteName: `${profile.name} Portfolio`, images: [{ url: "/sharani-profile.jpg", width: 1200, height: 1200, alt: "Sama Sharani Reddy" }] },
   twitter: { card: "summary_large_image", title: "Sama Sharani Reddy | Software Developer", description: profile.summary, images: ["/sharani-profile.jpg"] },
   robots: { index: true, follow: true },
-  icons: { icon: "/icon.svg", shortcut: "/icon.svg", apple: "/icon.svg" },
+  icons: { icon: `${siteUrl}/icon.svg`, shortcut: `${siteUrl}/icon.svg`, apple: `${siteUrl}/icon.svg` },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
