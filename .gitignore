@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.playwright-mcp/
+Sharani_resume.pdf
+WhatsApp Image 2026-12-17 at 02.08.14.jpeg
