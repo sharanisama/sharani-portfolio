@@ -40,7 +40,7 @@ The project includes page metadata, canonical URLs, Open Graph/Twitter metadata,
 
 ## Deployment
 
-The site is configured as a static export. Set the final production domain in `src/app/layout.tsx`, `src/app/sitemap.ts` and `src/app/robots.ts` if it differs from `sharanireddy.dev`. No deployment or public repository is claimed until one is verified.
+The live portfolio is hosted on GitHub Pages at https://sharanisama.github.io/sharani-portfolio/. The Pages workflow builds the static export with the repository base path. The Medical Appointment Booking case study links to the reviewed public source repository; other academic cases remain descriptive.
 
 ## Content integrity
 

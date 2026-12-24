@@ -2,7 +2,7 @@
 
 Software Developer and Full Stack Developer based in Dublin, Ireland.
 
-I build reliable web applications with a focus on clean interfaces, maintainable backend services, REST APIs and relational databases. I am currently interested in Software Developer, Full Stack Developer, Backend Developer and Graduate Software Engineer opportunities in Ireland.
+I build reliable web applications with a focus on clean interfaces, maintainable backend services, REST APIs and relational databases. I am currently interested in Software Developer, Full Stack Developer, Backend Developer and Graduate Software Engineer opportunities across Ireland.
 
 ## Technical toolkit
 
@@ -22,9 +22,9 @@ I build reliable web applications with a focus on clean interfaces, maintainable
 
 ## Featured portfolio work
 
-- Medical Appointment Booking System
-- AI-Driven Cloud Cost Optimisation
-- Credit Card Fraud Detection
+- [Medical Appointment Booking System](https://github.com/sharanisama/appointment-system) — local full-stack prototype; source and setup guide available.
+- [AI-Driven Cloud Cost Optimisation](https://sharanisama.github.io/sharani-portfolio/projects/ai-cloud-cost-optimisation/) — academic case study.
+- [Credit Card Fraud Detection](https://sharanisama.github.io/sharani-portfolio/projects/credit-card-fraud-detection/) — portfolio case study.
 
 ## Connect
 

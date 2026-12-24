@@ -9,6 +9,7 @@ export type Project = {
   technologies: string[];
   outcomes: string[];
   accent: "booking" | "cloud" | "fraud";
+  repository?: string;
 };
 
 export const profile = {
@@ -28,20 +29,21 @@ export const projects: Project[] = [
     slug: "medical-appointment-booking-system",
     category: "Full Stack",
     title: "Medical Appointment Booking System",
-    short: "A full-stack web application for booking and managing medical appointments with authentication and scheduling.",
+    short: "A full-stack local prototype for user registration, login and managing medical appointments.",
     overview:
-      "A portfolio case study exploring a role-aware appointment workflow for patients, doctors and administrators, built around a Node.js, Express.js and MySQL stack.",
+      "A portfolio case study exploring user registration, login and appointment CRUD operations with a Node.js, Express.js and MySQL stack.",
     problem:
       "Manual appointment handling can create avoidable scheduling conflicts and makes it harder for patients and staff to maintain one clear view of availability.",
     approach: [
-      "Model users, roles, doctors and appointment slots in a relational schema.",
-      "Separate HTTP routes, application logic and database access in the backend.",
-      "Validate booking input and protect role-specific operations.",
-      "Design responsive interfaces for discovery, booking and schedule management.",
+      "Model users and appointments in a relational database schema.",
+      "Separate Express routes, controllers and parameterised MySQL queries.",
+      "Use bcrypt password hashing and issue JWTs at login; appointment-route authorisation is a future improvement.",
+      "Provide browser interfaces for registration, login, booking and appointment management.",
     ],
     technologies: ["Node.js", "Express.js", "MySQL", "JavaScript", "HTML5", "CSS3", "JWT", "bcrypt"],
-    outcomes: ["Clear booking workflow", "Role-aware access model", "Maintainable REST API structure"],
+    outcomes: ["Appointment CRUD workflow", "Login and password hashing", "REST API and relational database structure"],
     accent: "booking",
+    repository: "https://github.com/sharanisama/appointment-system",
   },
   {
     slug: "ai-cloud-cost-optimisation",
